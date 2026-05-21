@@ -1,0 +1,41 @@
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background-color: #f8f9fa;
+}
+
+/* Expiry alert: less than 30 days until expiry */
+.medicine-table tbody tr.medicine-row-expiry td {
+  background-color: red !important;
+  color: white !important;
+}
+
+/* Low stock alert: quantity less than 10 */
+.medicine-table tbody tr.medicine-row-low-stock td {
+  background-color: yellow !important;
+  color: black !important;
+}
+
+.alert-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.alert-legend-item {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.9rem;
+}
+
+.alert-legend-swatch {
+  width: 24px;
+  height: 24px;
+  border: 1px solid #ccc;
+}

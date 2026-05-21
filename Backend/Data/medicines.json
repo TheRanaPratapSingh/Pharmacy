@@ -1,0 +1,38 @@
+[
+  {
+    "id": 1,
+    "fullName": "Paracetamol 500mg",
+    "notes": "Pain relief tablets",
+    "expiryDate": "2026-06-15T00:00:00",
+    "quantity": 23,
+    "price": 12.50,
+    "brand": "ABC Pharma"
+  },
+  {
+    "id": 2,
+    "fullName": "Amoxicillin 250mg",
+    "notes": "Antibiotic capsules",
+    "expiryDate": "2026-05-25T00:00:00",
+    "quantity": 6,
+    "price": 45.99,
+    "brand": "HealthCare Labs"
+  },
+  {
+    "id": 3,
+    "fullName": "Vitamin C 1000mg",
+    "notes": "Immunity supplement",
+    "expiryDate": "2027-01-10T00:00:00",
+    "quantity": 5,
+    "price": 18.00,
+    "brand": "NutriWell"
+  },
+  {
+    "id": 4,
+    "fullName": "test Medi",
+    "notes": "",
+    "expiryDate": "2026-06-11T00:00:00",
+    "quantity": 7,
+    "price": 100,
+    "brand": "Wipro"
+  }
+]
